@@ -22,7 +22,7 @@ playbooks reuse the same Python engine and its existing operations.
 an `UNRESOLVED` draft to complete and review. The default worker is a fixed
 Python client; an LLM is optional and cannot authorize operations or declare completion.
 
-![Structured Markdown is approved, executed through a protected broker, and checked against authenticated receipts.](docs/assets/dpr-workflow.png)
+![Structured Markdown is approved, executed through a protected broker, and checked against authenticated receipts.](docs/assets/dpr-overview.png)
 
 [Guide en français](README.fr.md)
 

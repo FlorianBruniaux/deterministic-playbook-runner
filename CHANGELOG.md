@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Replace the README infographics with English/French Gemini illustrations in ivory, graphite and orange. Show contract preparation, approval, per-step receipts, verification and the document example. Keep the editable technical diagrams and save the generation prompts.
+
 - Add a French authoring walkthrough, copyable Claude prompt, annotated source/contract example and a shared DPR skill with repository instructions for Claude Code and Codex. Keep drafts private and stop before operator approval. Exercise byte-count boundaries and both conditional branches of the new example.
 
 - Preserve supplementary attack results when the broker closes before its shutdown response, keep the primary failure, and cover both paths with real broker tests.

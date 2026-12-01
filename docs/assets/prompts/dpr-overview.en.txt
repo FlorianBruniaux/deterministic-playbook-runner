@@ -1,0 +1,91 @@
+Create ONE polished technical DATA INFOGRAPHIC for an open-source Python project. Landscape 3:2 canvas, native high resolution. The result must be a detailed explanatory poster, not a decorative illustration or a generic corporate flowchart. All visible copy is ENGLISH and is given verbatim below.
+
+EDITORIAL VISUAL STYLE
+Warm ivory paper #F3F0E9, warm white cards #FBF9F4, near-black graphite #191B1D, charcoal #292C30, vivid orange #F97316. Large bold condensed headline resembling Barlow Condensed, clean IBM Plex Sans style body, IBM Plex Mono style small technical labels. Black text on orange, dark text on paper. Fine graphite pencil diagrams and crisp geometric layout. Modest corner radii, thin charcoal strokes, occasional hard offset shadows, orange industrial brick markers. Precise editorial art direction, generous gutters, confident typography, subtle paper grain, small purposeful graphite drawings. No gradients, neon, blue, teal, purple, glossy 3D, stock imagery, decorative charts, invented badges or client branding. The ONLY saturated orange card is the execution panel. Other orange appears only as small step markers and thin connectors. Tiny human-at-work and small pencil robot may accompany their respective roles, never obscure labels. Make this look like a carefully designed contemporary engineering field guide.
+
+CANVAS AND HIERARCHY
+This is a FINISHED PUBLICATION, never an annotated layout or a wireframe. No percentages, measurement guides, construction labels, margins, coordinates or connector IDs may appear anywhere. Arrange a spacious hero header, then three preparation cards in a horizontal row. Beneath them place a small confined worker callout as explanatory text only, without any connector. The middle row has a wide orange execution panel on the left and a separate verification panel on the right. The bottom row has three compact informational cards: host evidence, document example, scope. End with a thin source footer. Typography and short lines must remain readable at 1000 pixels display width. Preserve generous breathing room.
+
+CLOSED VISIBLE TEXT INVENTORY
+Header product eyebrow, once: "DPR · DETERMINISTIC PLAYBOOK RUNNER"
+Main headline, huge, top left, once: "The LLM proposes. The runner controls."
+Subtitle, once: "An approved contract. Controlled steps. Verifiable receipts."
+
+Preparation card 1, each string once:
+"01 · DRAFT"
+"Claude or Codex + DPR skill"
+"Structured Markdown"
+"Each requirement mapped to a step"
+
+Preparation card 2, each string once:
+"02 · COMPILE"
+"Closed operation catalog"
+"Known actions and typed arguments"
+"UNRESOLVED: compilation refused"
+
+Preparation card 3, each string once:
+"03 · APPROVE"
+"Human review"
+"Contract, source and code bound by hash"
+"Compilation does not replace review"
+
+Small worker callout, each string once:
+"CONFINED WORKER"
+"Fixed client or optional LLM"
+"Requests only the authorized step"
+
+Large orange execution panel title, once: "04 · EXECUTE EACH STEP"
+Execution panel subheading, once: "Trusted runner + broker"
+Four sequential inner blocks, each phrase once:
+"Authorize step"
+"Begin receipt"
+"Effect + validation"
+"Result receipt"
+Execution panel bottom explanatory lines, each once:
+"Order enforced · failure: stop"
+"False condition: NOT_APPLICABLE, no effect"
+Execution panel concluding line, once: "Next step after successful validation"
+
+Separate verification panel, each string once:
+"05 · VERIFY"
+"Outside the worker"
+"Authenticate receipts"
+"Recompute outputs"
+"Check expected run and input"
+Two distinct verdict stamps, each once:
+"COMPLET"
+"INCOMPLET"
+
+Bottom host evidence card, each string once:
+"HOST-OWNED EVIDENCE"
+"Receipts bound to run and input"
+"HMAC chain · key outside the worker"
+"The worker cannot rewrite evidence"
+
+Bottom example card, each string once:
+"EXAMPLE · DOCUMENT IN 4 STEPS"
+"6 bytes: notice created"
+"1 byte: NOT_APPLICABLE"
+"8 receipts in both cases"
+
+Bottom scope card, each string once:
+"SCOPE v0.1"
+"Local files on macOS"
+"Trusted host and administrator"
+"Prose fidelity still needs review"
+
+Footer, once: "github.com/FlorianBruniaux/deterministic-playbook-runner"
+
+EXACT DIRECTED CONNECTOR INVENTORY
+The diagram is ACYCLIC. Do not draw any return arrow or loop. Repeat is explained in words, not by a connector.
+The preparation flow goes from DRAFT to COMPILE, then COMPILE to APPROVE, left to right.
+One clean elbow leads from APPROVE DOWN into the orange execution panel, avoiding all text and the worker callout.
+Inside the execution panel, align the four inner blocks HORIZONTALLY in this exact order: Authorize step, Begin receipt, Effect + validation, Result receipt. Connect adjacent blocks only, with exactly three rightward arrows. No line must return toward Effect + validation or Authorize step.
+One horizontal arrow leads from the right edge of the execution panel into the left edge of the verification panel.
+Inside verification use a neat brace after the checks to group the two verdict stamps. No connector originates at a verdict.
+The worker callout and all three bottom informational cards have NO arrows. Do not draw any evidence-to-execution line. The proof path is the execution-to-verification arrow, and the host evidence card explains where those proofs reside. The worker callout describes a restricted requester, never an approver. No extra directed arrows anywhere.
+
+FAITHFULNESS AND TYPOGRAPHY
+Print exactly the text inventory, accents included, each string once. Do not print these instruction headings, layout terms, colour codes or connector numbers. No extra caption, name, initials, slogan, logo, watermark, statistics or claim of 100% prose correctness. The conditional nonapplicable line means an authenticated result without executing that step's action. The four-step document example alone has eight begin/result receipts. HMAC verification is host-private, not a public signature. Source facts are the project's architecture, security and authoring documentation. Everything needed is in this brief, do not browse or invent.
+
+Use only ONE approval-to-execution connector. Never duplicate that connector in two colours. Icons: robot or terminal for the worker, a reviewed document for human approval.

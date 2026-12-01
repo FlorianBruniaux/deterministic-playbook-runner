@@ -1,0 +1,89 @@
+Create ONE polished technical DATA INFOGRAPHIC for an open-source Python project. Landscape 3:2 canvas, native high resolution. The result must be a detailed explanatory poster, not a decorative illustration or a generic corporate flowchart. All visible copy is FRENCH and is given verbatim below.
+
+EDITORIAL VISUAL STYLE
+Warm ivory paper #F3F0E9, warm white cards #FBF9F4, near-black graphite #191B1D, charcoal #292C30, vivid orange #F97316. Large bold condensed headline resembling Barlow Condensed, clean IBM Plex Sans style body, IBM Plex Mono style small technical labels. Black text on orange, dark text on paper. Fine graphite pencil diagrams and crisp geometric layout. Modest corner radii, thin charcoal strokes, occasional hard offset shadows, orange industrial brick markers. Precise editorial art direction, generous gutters, confident typography, subtle paper grain, small purposeful graphite drawings. No gradients, neon, blue, teal, purple, glossy 3D, stock imagery, decorative charts, invented badges or client branding. The ONLY saturated orange card is the execution panel. Other orange appears only as small step markers and thin connectors. Tiny human-at-work and small pencil robot may accompany their respective roles, never obscure labels. Make this look like a carefully designed contemporary engineering field guide.
+
+CANVAS AND HIERARCHY
+This is a FINISHED PUBLICATION, never an annotated layout or a wireframe. No percentages, measurement guides, construction labels, margins, coordinates or connector IDs may appear anywhere. Arrange a spacious hero header, then three preparation cards in a horizontal row. Beneath them place a small confined worker callout as explanatory text only, without any connector. The middle row has a wide orange execution panel on the left and a separate verification panel on the right. The bottom row has three compact informational cards: host evidence, document example, scope. End with a thin source footer. Typography and short lines must remain readable at 1000 pixels display width. Preserve generous breathing room.
+
+CLOSED VISIBLE TEXT INVENTORY
+Header product eyebrow, once: "DPR · DETERMINISTIC PLAYBOOK RUNNER"
+Main headline, huge, top left, once: "Le LLM propose. Le runner contrôle."
+Subtitle, once: "Un contrat approuvé, des étapes contrôlées, des reçus vérifiables."
+
+Preparation card 1, each string once:
+"01 · PROPOSER"
+"Claude ou Codex + skill /dpr"
+"Markdown structuré"
+"Chaque obligation reliée à une étape"
+
+Preparation card 2, each string once:
+"02 · COMPILER"
+"Catalogue fermé"
+"Actions connues et arguments typés"
+"UNRESOLVED : compilation refusée"
+
+Preparation card 3, each string once:
+"03 · APPROUVER"
+"Relecture humaine"
+"Contrat, source et code liés par hash"
+"La compilation ne remplace pas la revue"
+
+Small worker callout, each string once:
+"AGENT CONFINÉ"
+"Client fixe ou LLM optionnel"
+"Demande uniquement l’étape autorisée"
+
+Large orange execution panel title, once: "04 · EXÉCUTER CHAQUE ÉTAPE"
+Execution panel subheading, once: "Runner + broker de confiance"
+Four sequential inner blocks, each phrase once:
+"Autoriser l’étape"
+"Reçu de début"
+"Effet + contrôle"
+"Reçu de résultat"
+Execution panel bottom explanatory lines, each once:
+"Ordre imposé · échec : arrêt"
+"Condition fausse : NOT_APPLICABLE, sans effet"
+Execution panel concluding line, once: "Étape suivante après contrôle réussi"
+
+Separate verification panel, each string once:
+"05 · VÉRIFIER"
+"Hors du worker"
+"Authentifier les reçus"
+"Recalculer les sorties"
+"Contrôler le run et l’entrée attendus"
+Two distinct verdict stamps, each once:
+"COMPLET"
+"INCOMPLET"
+
+Bottom host evidence card, each string once:
+"PREUVES CÔTÉ HÔTE"
+"Reçus liés au run et à l’entrée"
+"Chaîne HMAC · clé hors du worker"
+"Le worker ne réécrit pas les preuves"
+
+Bottom example card, each string once:
+"EXEMPLE · DOCUMENT EN 4 ÉTAPES"
+"6 octets : notice créée"
+"1 octet : NOT_APPLICABLE"
+"8 reçus dans les deux cas"
+
+Bottom scope card, each string once:
+"PÉRIMÈTRE v0.1"
+"Fichiers locaux sur macOS"
+"Hôte et administrateur de confiance"
+"La fidélité à la prose reste à relire"
+
+Footer, once: "github.com/FlorianBruniaux/deterministic-playbook-runner"
+
+EXACT DIRECTED CONNECTOR INVENTORY
+The diagram is ACYCLIC. Do not draw any return arrow or loop. Repeat is explained in words, not by a connector.
+The preparation flow goes from PROPOSER to COMPILER, then COMPILER to APPROUVER, left to right.
+One clean elbow leads from APPROUVER DOWN into the orange execution panel, avoiding all text and the worker callout.
+Inside the execution panel, align the four inner blocks HORIZONTALLY in this exact order: Autoriser l’étape, Reçu de début, Effet + contrôle, Reçu de résultat. Connect adjacent blocks only, with exactly three rightward arrows. No line must return toward Effet + contrôle or Autoriser l’étape.
+One horizontal arrow leads from the right edge of the execution panel into the left edge of the verification panel.
+Inside verification use a neat brace after the checks to group the two verdict stamps. No connector originates at a verdict.
+The worker callout and all three bottom informational cards have NO arrows. Do not draw any evidence-to-execution line. The proof path is the execution-to-verification arrow, and the host evidence card explains where those proofs reside. The worker callout describes a restricted requester, never an approver. No extra directed arrows anywhere.
+
+FAITHFULNESS AND TYPOGRAPHY
+Print exactly the text inventory, accents included, each string once. Do not print these instruction headings, layout terms, colour codes or connector numbers. No extra caption, name, initials, slogan, logo, watermark, statistics or claim of 100% prose correctness. The conditional nonapplicable line means an authenticated result without executing that step's action. The four-step document example alone has eight begin/result receipts. HMAC verification is host-private, not a public signature. Source facts are the project's architecture, security and authoring documentation. Everything needed is in this brief, do not browse or invent.

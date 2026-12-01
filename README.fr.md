@@ -9,7 +9,7 @@ Les playbooks partagent un moteur Python et un catalogue d'opérations.
 un brouillon `UNRESOLVED` à compléter et relire. Le LLM est optionnel, sans
 autorité sur le verdict.
 
-![Un contrat approuvé passe par un broker protégé, puis un vérificateur contrôle les sorties et les reçus.](docs/assets/dpr-workflow.fr.png)
+![Un contrat approuvé passe par un broker protégé, puis un vérificateur contrôle les sorties et les reçus.](docs/assets/dpr-overview.fr.png)
 
 ## Compiler un playbook
 

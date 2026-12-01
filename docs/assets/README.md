@@ -1,16 +1,36 @@
-# Infographic sources
+# Infographics and diagram sources
 
-The EN and FR diagrams describe the same implemented flow: structured contract,
-reviewed version-bound approval, broker-controlled effects, host-owned receipts
-and final verification. The worker request path is distinct from the host
-proof path. Scope is local files on macOS with a trusted host.
+## README overviews
 
-Visible wording is defined in `COPY` in `scripts/generate-infographic.py`,
-based on [the architecture](../architecture.md) and [trust boundary](../SECURITY.md).
-No unsupported cloud capability or universal guarantee appears in the diagram.
-Colors are in `identity.json`. Arial/system font fallback is used, with no
-third-party fonts bundled. Images and original source use the project MIT license.
+The illustrated overviews show contract preparation, operator review,
+controlled execution, host-owned receipts and final verification. The document
+example has four steps and eight begin/result receipts in either condition
+branch. Scope and trust assumptions remain visible in the image.
 
+- [English overview](dpr-overview.png), [generation prompt](prompts/dpr-overview.en.txt).
+- [French overview](dpr-overview.fr.png), [generation prompt](prompts/dpr-overview.fr.txt).
+
+These images were generated with Gemini 3 Pro Image in an ivory, graphite and
+orange editorial style. The native JPEG responses were converted to PNG
+without cropping or resizing. The committed files are the reviewed outputs.
+Regeneration from a prompt can change wording, placement and connectors, so
+inspect the result before replacing either image. Typography is rasterized,
+with no external fonts required to display it.
+
+The facts come from [the architecture](../architecture.md),
+[trust boundary](../SECURITY.md) and [authoring walkthrough](../write-a-playbook.fr.md).
+The images explain the implemented file workflow. They do not claim a proof
+of arbitrary-prose fidelity or public verification of receipts without the host key.
+
+## Editable technical diagrams
+
+The original [English SVG](dpr-workflow.svg) and [French SVG](dpr-workflow.fr.svg)
+remain available for a compact technical view. The worker request path is
+distinct from the host proof path. Scope is local files on macOS with a
+trusted host.
+
+Their visible wording is defined in `COPY` in `scripts/generate-infographic.py`.
+Their colors are in `identity.json`. Arial/system font fallback is used.
 From the repository root:
 
 ```sh
@@ -19,9 +39,9 @@ npm ci --ignore-scripts
 npm run render:infographic
 ```
 
-The generator and renderer resolve their paths from their own files, so they
-also work when invoked from another directory. Node and resvg are build-time
-image tools only. They are not dependencies of the Python CLI. The committed
-SVG and PNG files let users read the diagrams without any build tools. Fonts
-can differ across operating systems; use the committed PNG for the reviewed
-rendering.
+These commands regenerate only the technical SVG/PNG diagrams. The generator
+and renderer resolve paths from their own files. Node and resvg are build-time
+image tools, with no role in the Python runtime. Fonts can differ across
+operating systems, so use the committed PNG for the reviewed rendering.
+
+The images and source files are distributed under the project MIT license.
