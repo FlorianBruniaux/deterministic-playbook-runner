@@ -1,0 +1,158 @@
+.gitignore
+  s_50346d5659eae0::t_3cdcad14241d86 8-15
+  s_50346d5659eae0::t_4acb070deaf029 1-7
+docs/architecture.md
+  s_50346d5659eae0::t_be26d7c6832736 1-83
+llms.txt
+  s_50346d5659eae0::t_be26d7c6832736 1-14
+scripts/generate-infographic.py
+  s_50346d5659eae0::t_591f6b76d05c91 1-99
+.gitattributes
+  s_50346d5659eae0::t_582cc0abb215fc 1-2
+CONTRIBUTING.md
+  s_50346d5659eae0::t_be26d7c6832736 1-35
+scripts/campaign.py
+  s_50346d5659eae0::t_3cdcad14241d86 92
+  s_50346d5659eae0::t_17dfe3a3b3e652 1-91,93-105
+README.fr.md
+  s_50346d5659eae0::t_be26d7c6832736 1-80
+.github/workflows/tests.yml
+  s_50346d5659eae0::t_be26d7c6832736 1-41
+docs/getting-started.md
+  s_50346d5659eae0::t_be26d7c6832736 1-104
+docs/assets/identity.json
+  s_50346d5659eae0::t_591f6b76d05c91 1-17
+pyproject.toml
+  s_50346d5659eae0::t_3cdcad14241d86 7-16
+  s_50346d5659eae0::t_8e3c4dc4535108 1-6,17-21
+scripts/render-infographic.cjs
+  s_50346d5659eae0::t_591f6b76d05c91 1-11
+ROADMAP.md
+  s_50346d5659eae0::t_be26d7c6832736 1-21
+docs/assets/dpr-workflow.fr.svg
+  s_50346d5659eae0::t_591f6b76d05c91 1-2
+tests/fixtures/scenarios.json
+  s_50346d5659eae0::t_3cdcad14241d86 1-122
+docs/assets/README.md
+  s_50346d5659eae0::t_591f6b76d05c91 1-27
+docs/installation.md
+  s_50346d5659eae0::t_be26d7c6832736 1-50
+SECURITY.md
+  s_50346d5659eae0::t_be26d7c6832736 1-21
+docs/testing.md
+  s_50346d5659eae0::t_be26d7c6832736 1-119
+package.json
+  s_50346d5659eae0::t_591f6b76d05c91 1-7
+docs/playbook-format.md
+  s_50346d5659eae0::t_be26d7c6832736 1-97
+README.md
+  s_50346d5659eae0::t_b421efd780e555 26,28,30,35,37,45,47-48,50-51,53,59,61,64,96,101,104,106,112,117,119,121
+  s_50346d5659eae0::t_be26d7c6832736 3-25,27,29,31-34,36,38-44,46,49,52,55-58,60,62-63,65-95,97-100,102-103,105,107-111,113-116,118,120,122-140
+  s_50346d5659eae0::t_8856d6a05c2a53 1-2,54
+CHANGELOG.md
+  s_50346d5659eae0::t_c195878e765f73 9-14
+  s_50346d5659eae0::t_b421efd780e555 7-8
+  s_50346d5659eae0::t_be26d7c6832736 5-6
+  s_50346d5659eae0::t_758cf0f3a260e5 1-4
+docs/assets/dpr-workflow.svg
+  s_50346d5659eae0::t_591f6b76d05c91 1-2
+scripts/reverify.py
+  s_50346d5659eae0::t_3cdcad14241d86 10
+  s_50346d5659eae0::t_37d91d90f047d2 1-9,11-109
+LICENSE
+  s_50346d5659eae0::t_be26d7c6832736 1-21
+docs/SECURITY.md
+  s_50346d5659eae0::t_8c26e27203dc86 1-17
+dpr/__init__.py
+  s_50346d5659eae0::t_c9eceed7ea4af5 1-2
+dpr/__main__.py
+  s_50346d5659eae0::t_10dc2f0f7eda2b 1-2
+dpr/approval.py
+  s_50346d5659eae0::t_c7031fcbc65f09 1-65
+dpr/broker.py
+  s_50346d5659eae0::t_4139c392281c64 1-151
+dpr/catalog.py
+  s_50346d5659eae0::t_eb6d62ba16100c 1-60
+dpr/checks.py
+  s_50346d5659eae0::t_724aa3c363e250 1-91
+dpr/cli.py
+  s_50346d5659eae0::t_fe25716fb2b2b4 1-77
+dpr/compiler.py
+  s_50346d5659eae0::t_815eaa8cb871df 1-76
+dpr/io.py
+  s_50346d5659eae0::t_7cb4565cf07b92 1-59
+dpr/isolation.py
+  s_50346d5659eae0::t_f647532cc60582 1-50
+dpr/operations.py
+  s_50346d5659eae0::t_058180a164b9db 1-83
+dpr/runner.py
+  s_50346d5659eae0::t_a3c27468e4d522 1-191
+dpr/server.py
+  s_50346d5659eae0::t_9c3f1abf87cd34 1-129
+dpr/verifier.py
+  s_50346d5659eae0::t_3784f9e49fc489 1-81
+examples/conflicting.csv
+  s_50346d5659eae0::t_b99f73d0210253 1-3
+examples/document.md
+  s_50346d5659eae0::t_0f093c25441372 1-76
+examples/document.txt
+  s_50346d5659eae0::t_2d4157bb2b5d74 1
+examples/invoices.csv
+  s_50346d5659eae0::t_219b7011c55b21 1-6
+examples/invoices.md
+  s_50346d5659eae0::t_46462aa1cc44bc 1-123
+examples/tiny.txt
+  s_50346d5659eae0::t_27ae543d7cd95a 1
+examples/under-threshold.csv
+  s_50346d5659eae0::t_0bfb834673793b 1-2
+package-lock.json
+  s_50346d5659eae0::t_d53cba5dfbbe24 1-253
+scripts/controller.py
+  s_50346d5659eae0::t_785189bf45b5f0 1-14
+scripts/package_smoke.py
+  s_50346d5659eae0::t_781c7eb41037fc 1-17
+scripts/serve_test.py
+  s_50346d5659eae0::t_9404178168f6f0 1-17
+scripts/supplemental_attack.py
+  s_50346d5659eae0::t_91fecd702af8aa 1-25
+tests/test_cli.py
+  s_50346d5659eae0::t_92c1b907b1cbba 1-18
+tests/test_compiler.py
+  s_50346d5659eae0::t_89589dcfa9c7f3 1-37
+tests/test_isolation.py
+  s_50346d5659eae0::t_b0bc99f883f1cc 1-30
+tests/test_observer.py
+  s_50346d5659eae0::t_1d5161b6122ce5 1-27
+tests/test_operations.py
+  s_50346d5659eae0::t_ae320a804f1e10 1-25
+tests/test_review_regressions.py
+  s_50346d5659eae0::t_d153a2ab6aeddf 1-80
+tests/test_runner.py
+  s_50346d5659eae0::t_e780e0fc81079d 1-39
+tests/test_security.py
+  s_50346d5659eae0::t_f46485b8bba62f 1-75
+worker/__init__.py
+  s_50346d5659eae0::t_076a6cbcf8a4a0 1
+worker/attack.py
+  s_50346d5659eae0::t_be43bbebbdd8ab 1-37
+worker/client.py
+  s_50346d5659eae0::t_805411e8833c5f 1-8
+worker/probe.py
+  s_50346d5659eae0::t_dc72c65b080e56 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "51ce7e8a09a4b7770d91404e9e4ded82cefb3a9a",
+  "prompts": {},
+  "sessions": {
+    "s_50346d5659eae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba5-d1f9-7a31-b97a-bed678369df0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
