@@ -1,0 +1,29 @@
+CHANGELOG.md
+  s_50346d5659eae0::t_2a19474d9ed526 5-6
+README.fr.md
+  s_50346d5659eae0::t_367b622965ae78 81-95
+README.md
+  s_50346d5659eae0::t_1b3bd8ae0ccf04 133-146
+docs/perplexity-research-prompt.md
+  s_50346d5659eae0::t_4631fa7b38b12b 1-33
+docs/related-projects.md
+  s_50346d5659eae0::t_c30ac151aa7e3a 1-70
+llms.txt
+  s_50346d5659eae0::t_ed889727945e40 12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a1dfee4e39ee18f5c33db48f98db684e3c94f0f",
+  "prompts": {},
+  "sessions": {
+    "s_50346d5659eae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba5-d1f9-7a31-b97a-bed678369df0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
