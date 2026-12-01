@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "deterministic-playbook-runner"
+version = "0.1.0"
+description = "Run approved Markdown playbooks with a deterministic Python runner and authenticated execution evidence"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Florian Bruniaux"}]
+keywords = ["playbook", "workflow", "deterministic", "agent-security", "markdown"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Operating System :: MacOS"]
+[project.urls]
+Homepage = "https://github.com/FlorianBruniaux/deterministic-playbook-runner"
+Documentation = "https://github.com/FlorianBruniaux/deterministic-playbook-runner/tree/main/docs"
+Issues = "https://github.com/FlorianBruniaux/deterministic-playbook-runner/issues"
+requires-python = ">=3.11"
+[project.scripts]
+dpr = "dpr.cli:main"
+[tool.setuptools.packages.find]
+include = ["dpr*", "worker*"]

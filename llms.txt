@@ -1,0 +1,14 @@
+# Deterministic Playbook Runner
+
+> Execute approved structured Markdown through a fixed Python runner with protected effects and authenticated evidence.
+
+- [README](README.md): product scope and first commands.
+- [Installation](docs/installation.md): macOS/Homebrew requirements.
+- [Quickstart](docs/getting-started.md): compile, approve, execute, reject invalid input, detect tampering.
+- [Contract reference](docs/playbook-format.md): exact schema and supported actions.
+- [Architecture](docs/architecture.md): trusted host, broker, worker and verifier.
+- [Trust boundary](docs/SECURITY.md): threat model and exclusions.
+- [Tests](docs/testing.md): local suite, optional model campaign and private proof state.
+- [Scenarios](tests/fixtures/scenarios.json): 18 expected acceptance cases.
+
+Do not invent actions, treat a draft as approved, disable confinement, trust worker text as evidence, export host keys, or claim automatic prose equivalence. COMPLET and INCOMPLET are the literal CLI verdict tokens. Unsupported or uncertain execution must not be described as successful coverage.

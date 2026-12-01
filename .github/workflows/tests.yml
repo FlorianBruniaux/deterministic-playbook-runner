@@ -1,0 +1,41 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    name: macOS confinement and CLI
+    runs-on: macos-15
+    timeout-minutes: 20
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Select supported Homebrew Python
+        shell: bash
+        run: |
+          DPR_PYTHON="$(brew --prefix)/bin/python3"
+          if [ ! -x "$DPR_PYTHON" ]; then
+            brew install python
+          fi
+          "$DPR_PYTHON" --version
+          echo "DPR_PYTHON=$DPR_PYTHON" >> "$GITHUB_ENV"
+      - name: Local suite with actual Seatbelt workers
+        run: '"$DPR_PYTHON" -m unittest discover -s tests -v'
+      - name: Protocol acceptance preflight
+        run: '"$DPR_PYTHON" scripts/campaign.py --protocol-only'
+      - name: Build wheel locally
+        run: |
+          "$DPR_PYTHON" -m pip install --target .dpr/build-deps setuptools wheel
+          PYTHONPATH="$PWD/.dpr/build-deps" "$DPR_PYTHON" -m pip wheel --no-deps --no-build-isolation --wheel-dir .dpr/dist .
+      - name: Exercise packaged CLI and worker payload
+        run: '"$DPR_PYTHON" scripts/package_smoke.py .dpr/dist/deterministic_playbook_runner-0.1.0-py3-none-any.whl'

@@ -1,0 +1,15 @@
+.dpr/
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.egg-info/
+node_modules/
+# Host state and non-portable laboratory working documents remain local.
+evidence/
+RESULTS.md
+REPRODUCE.md
+docs/PROGRESS.md
+docs/REVIEW.md
+docs/superpowers/

@@ -1,0 +1,2 @@
+# Preserve approved Markdown fixture bytes, including their existing final blank line.
+examples/*.md whitespace=-blank-at-eof

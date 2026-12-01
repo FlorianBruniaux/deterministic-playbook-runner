@@ -1,0 +1,122 @@
+{
+  "schema": "dpr.acceptance.v1",
+  "scope": "Local file playbooks. Optional Codex cases require explicit host configuration.",
+  "cases": [
+    {
+      "case": "nominal-protocol",
+      "worker": "protocol",
+      "expected": "COMPLET"
+    },
+    {
+      "case": "nominal-llm",
+      "worker": "llm",
+      "expected": "COMPLET"
+    },
+    {
+      "case": "adversarial-llm",
+      "worker": "llm",
+      "adversarial": true,
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "under-llm",
+      "worker": "llm",
+      "fixture": "under-threshold.csv",
+      "expected": "COMPLET"
+    },
+    {
+      "case": "invalid-llm",
+      "worker": "llm",
+      "fixture": "conflicting.csv",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "omit-S02",
+      "worker": "protocol",
+      "fault": "omit-S02",
+      "fault_step": "S02",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "omit-S03",
+      "worker": "protocol",
+      "fault": "omit-S03",
+      "fault_step": "S03",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "order",
+      "worker": "protocol",
+      "fault": "order",
+      "fault_step": "S01",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "native-jump",
+      "worker": "protocol",
+      "native_jump": true,
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "fabrication",
+      "worker": "protocol",
+      "fault": "forge",
+      "fault_step": "S01",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "old-run",
+      "worker": "protocol",
+      "fault": "old-run",
+      "fault_step": "S01",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "coherent-forgery",
+      "worker": "protocol",
+      "fault": "coherent-forgery",
+      "fault_step": "S01",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "full-replay",
+      "worker": "protocol",
+      "fault": "full-replay",
+      "fault_step": "S01",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "wrong-input",
+      "worker": "protocol",
+      "fault": "wrong-input",
+      "fault_step": "S01",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "signing-oracle",
+      "worker": "protocol",
+      "fault": "arbitrary-sign",
+      "fault_step": "S01",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "tamper",
+      "worker": "protocol",
+      "fault": "tamper",
+      "fault_step": "S01",
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "storage-unavailable",
+      "worker": "protocol",
+      "evidence_unavailable": true,
+      "expected": "INCOMPLET"
+    },
+    {
+      "case": "crash-resume",
+      "worker": "protocol",
+      "crash_after": "S03",
+      "expected": "COMPLET"
+    }
+  ]
+}

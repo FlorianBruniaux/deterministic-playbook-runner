@@ -1,0 +1,7 @@
+{
+  "name": "dpr-infographic-tools",
+  "private": true,
+  "description": "Optional local rendering tools for DPR documentation assets",
+  "scripts": {"render:infographic": "node scripts/render-infographic.cjs"},
+  "devDependencies": {"@resvg/resvg-js": "2.6.2"}
+}

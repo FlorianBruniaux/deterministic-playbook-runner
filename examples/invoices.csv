@@ -1,0 +1,6 @@
+id,status,amount_cents
+F001,paid,1050
+F002,paid,2000
+F002,paid,2000
+F003,void,900
+F004,paid,525

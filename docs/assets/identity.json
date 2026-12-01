@@ -1,0 +1,17 @@
+{
+  "nom": "DPR",
+  "couleurs": {
+    "page": "#0B1220",
+    "card": "#141F30",
+    "ink": "#F8FAFC",
+    "ink2": "#CBD5E1",
+    "ink3": "#94A3B8",
+    "border": "#334155",
+    "accent": "#0F766E",
+    "onAccent": "#FFFFFF",
+    "onAccentSoft": "#E2F3F0",
+    "marqueur": "#2DD4BF",
+    "warn": "#FBBF24"
+  },
+  "police": {"famille": "Arial", "secours": "Helvetica, sans-serif"}
+}
