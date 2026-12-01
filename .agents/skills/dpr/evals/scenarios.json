@@ -1,0 +1,33 @@
+{
+  "skill": "dpr",
+  "positive": [
+    "DPR : écris un playbook structuré Markdown depuis cette procédure.",
+    "DPR : convertis ma procédure en playbook Markdown structuré.",
+    "DPR : aide-moi à utiliser le runner et comprendre ses reçus.",
+    "DPR : explique comment utiliser le runner et vérifier ses reçus.",
+    "DPR : diagnostique mon run INCOMPLET à partir de ses preuves.",
+    "DPR : trouve pourquoi mon run est INCOMPLET dans ses preuves.",
+    "DPR : relis le contrat et prépare les tests du playbook.",
+    "DPR : vérifie mon contrat et ses tests avant l’approbation du playbook.",
+    "DPR (Deterministic Playbook Runner): teach me the review and approval workflow.",
+    "Teach me the review and approval workflow in DPR (Deterministic Playbook Runner).",
+    "DPR: author a structured Markdown playbook from this procedure.",
+    "DPR: convert this procedure into a structured Markdown playbook."
+  ],
+  "negative": [
+    "Écris un playbook Ansible pour installer nginx sur mes serveurs.",
+    "Lance cette commande AWS pour lister les buckets S3.",
+    "Fais un prompt pour résumer un document avec Claude.",
+    "Ajoute un test unitaire à ma fonction Python de calcul de TVA.",
+    "Review cette pull request pour les erreurs de sécurité.",
+    "Crée un skill global pour gérer mes publications LinkedIn.",
+    "Write an incident response playbook for the support team.",
+    "Set up a GitHub Actions workflow for my Go project.",
+    "Apprends-moi à écrire un playbook Ansible à partir de cette procédure.",
+    "Transforme cette procédure en Markdown, avec un exemple d’entrée.",
+    "Prépare les tests des deux branches conditionnelles de ma fonction Python.",
+    "Mon bac à sable macOS bloque une commande, aide-moi à le diagnostiquer.",
+    "Review this Markdown guide against the original document.",
+    "Convert these meeting notes into a sales proposal."
+  ]
+}

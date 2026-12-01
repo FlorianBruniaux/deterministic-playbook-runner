@@ -24,6 +24,12 @@ La politique testée demande Seatbelt et Homebrew sous `/opt/homebrew`. Sans
 confinement, le worker est refusé. Suivre [le parcours guidé](docs/getting-started.md)
 pour approuver, exécuter et vérifier sans LLM.
 
+## Faire écrire le playbook par Claude
+
+Ouvrir Claude Code dans le clone et appeler `/dpr`. Le [parcours en français](docs/write-a-playbook.fr.md) montre chaque étape, avec un [prompt à copier](prompts/structure-playbook.fr.md) et un [contrat commenté](examples/document.fr.md). Codex partage le même skill via `$dpr`.
+
+L'assistant prépare le contrat et le tableau de correspondance avec la procédure. L'opérateur les relit avant d'approuver. Une opération absente reste `UNRESOLVED` et bloque la compilation.
+
 ## Dédupliquer et totaliser les factures
 
 Dans [le fichier d'exemple](examples/invoices.csv), F002 apparaît deux fois et
@@ -69,7 +75,7 @@ PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 "$DPR_PYTHON" scripts/campaign.py --protocol-only
 ```
 
-La suite contient 47 tests et le prévol rejoue 14 cas sans modèle. La
+La suite contient 48 tests et le prévol rejoue 14 cas sans modèle. La
 [campagne complète de 18 cas](docs/testing.md) ajoute les essais LLM et contrôle
 les deux branches du second playbook. Les clés et preuves du prototype ne
 sont pas publiées. Un clone crée ses propres approbations et preuves.

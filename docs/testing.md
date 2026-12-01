@@ -9,10 +9,13 @@ Run from the repository root using the interpreter selected in
 PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 ```
 
-The current suite has 47 tests. It exercises CLI round trips, compiler refusal,
+The current suite has 48 tests. It exercises CLI round trips, compiler refusal,
 strict JSON checks, approval drift, real OS denial probes, inherited descriptor
 closure, conditional branches, source/code identity and pending-effect recovery.
 Several tests succeed precisely because an operation is refused.
+The [French authoring example](../examples/document.fr.md) is also executed
+with three/four bytes, UTF-8 bytes and an empty input, checking both notice
+branches and the authenticated receipt status.
 
 The [document playbook](../examples/document.md) is exercised with both a true
 and false notice condition. Both runs complete. The acceptance harness also

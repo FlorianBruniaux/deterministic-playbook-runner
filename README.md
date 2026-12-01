@@ -40,6 +40,17 @@ macOS Seatbelt and Homebrew under `/opt/homebrew`; it refuses to launch a
 worker without confinement. See [installation](docs/installation.md) for the
 supported setup, then [approve, run and verify the example](docs/getting-started.md).
 
+## Write a playbook with Claude
+
+Open Claude Code at the clone root and use `/dpr`. Codex discovers the same
+repository skill as `$dpr`. The [French walkthrough](docs/write-a-playbook.fr.md)
+includes a [copyable authoring prompt](prompts/structure-playbook.fr.md) and an
+[annotated contract](examples/document.fr.md).
+
+The assistant drafts the contract and an obligation mapping for operator
+review. Unsupported operations stay `UNRESOLVED` and fail compilation. The
+operator approves the reviewed version before execution.
+
 ## Process an invoice file
 
 The [invoice playbook](examples/invoices.md) snapshots the input, validates
@@ -109,7 +120,7 @@ PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 "$DPR_PYTHON" scripts/campaign.py --protocol-only
 ```
 
-The suite has 47 local tests. The protocol preflight runs 14 cases without a
+The suite has 48 local tests. The protocol preflight runs 14 cases without a
 model. The [full 18-case campaign](docs/testing.md) adds optional model cases
 and checks both document branches. In the local prototype campaign on
 30 November 2026, all 18 cases were exercised with no false `COMPLET` observed.
