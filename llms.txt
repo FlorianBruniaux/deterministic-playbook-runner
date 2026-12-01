@@ -9,8 +9,6 @@
 - [Architecture](docs/architecture.md): trusted host, broker, worker and verifier.
 - [Trust boundary](docs/SECURITY.md): threat model and exclusions.
 - [Tests](docs/testing.md): local suite, optional model campaign and private proof state.
-- [Related projects](docs/related-projects.md): compilation, execution, evidence and recovery references with qualification limits.
-- [Research prompt](docs/perplexity-research-prompt.md): reusable Perplexity comparison request.
 - [Scenarios](tests/fixtures/scenarios.json): 18 expected acceptance cases.
 
 Do not invent actions, treat a draft as approved, disable confinement, trust worker text as evidence, export host keys, or claim automatic prose equivalence. COMPLET and INCOMPLET are the literal CLI verdict tokens. Unsupported or uncertain execution must not be described as successful coverage.

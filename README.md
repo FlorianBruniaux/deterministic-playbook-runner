@@ -130,20 +130,6 @@ and distributed workflows are outside v0.1.
 - [Contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md)
 - [Roadmap](ROADMAP.md), [changelog](CHANGELOG.md) and [infographic sources](docs/assets/README.md)
 
-## Inspirations and related projects
-
-The initial lab compared [SLC](https://github.com/sublang-ai/slc) and
-[Playbook](https://github.com/sublang-ai/playbook) with a fixed Python runner.
-Other references address specific parts of the problem:
-
-- [Calcifier](https://github.com/trailofbits/calcifier): skills compiled into reviewable Python.
-- [SOPkit](https://github.com/s0912758806p/agentic-sop-to-work) and [Devkit](https://github.com/5uck1ess/devkit): declared steps, execution gates and engine-owned commands.
-- [Sanna](https://github.com/sanna-ai/sanna) and [in-toto](https://in-toto.io/docs/getting-started/): authenticated receipts and process provenance.
-
-See the [comparison and evidence limits](docs/related-projects.md), including
-FlowForge and Temporal, and the [Perplexity research prompt](docs/perplexity-research-prompt.md).
-These projects are design references. DPR's runtime uses standard-library Python.
-
 Related: [AgentSec Triage](https://github.com/FlorianBruniaux/agentsec-triage)
 for repository triage, and [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)
 for coding-agent documentation.

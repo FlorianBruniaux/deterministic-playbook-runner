@@ -2,8 +2,6 @@
 
 ## [Unreleased]
 
-- Add sourced inspirations and related-project comparisons, Agentic Ecosystem Map coverage limits, and a reusable Perplexity research prompt.
-
 - Shorten both READMEs, replace generic headings with task names, and add invoice input/output, conditional-step and refusal examples.
 
 - Prepare the public alpha: English/French entry points, task-oriented documentation, MIT license, macOS CI, portable scenario fixtures and reproducible SVG/PNG infographics.
