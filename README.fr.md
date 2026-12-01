@@ -78,5 +78,20 @@ Une nouvelle procédure compose les [opérations existantes](docs/playbook-forma
 Une opération absente demande du code, des contrôles et des tests. AWS reste
 hors du périmètre v0.1.
 
+## Inspirations et projets voisins
+
+Le labo initial comparait [SLC](https://github.com/sublang-ai/slc) et
+[Playbook](https://github.com/sublang-ai/playbook) à un runner Python fixe.
+[Calcifier](https://github.com/trailofbits/calcifier) compile des skills en Python.
+[SOPkit](https://github.com/s0912758806p/agentic-sop-to-work) et
+[Devkit](https://github.com/5uck1ess/devkit) apportent des exemples de gates et de
+commandes pilotées par un moteur. [Sanna](https://github.com/sanna-ai/sanna) et
+[in-toto](https://in-toto.io/docs/getting-started/) servent de références pour
+les reçus authentifiés et la provenance.
+
+Le [comparatif sourcé](docs/related-projects.md) distingue leurs mécanismes et
+les protections restant à qualifier. Le [prompt Perplexity](docs/perplexity-research-prompt.md)
+permet de poursuivre la recherche. DPR conserve son propre moteur Python.
+
 [Installation](docs/installation.md) · [Architecture](docs/architecture.md) ·
 [Limites de sécurité](docs/SECURITY.md) · [Licence MIT](LICENSE)
