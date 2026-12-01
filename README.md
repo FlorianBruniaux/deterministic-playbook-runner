@@ -109,7 +109,7 @@ PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 "$DPR_PYTHON" scripts/campaign.py --protocol-only
 ```
 
-The suite has 45 local tests. The protocol preflight runs 14 cases without a
+The suite has 47 local tests. The protocol preflight runs 14 cases without a
 model. The [full 18-case campaign](docs/testing.md) adds optional model cases
 and checks both document branches. In the local prototype campaign on
 30 November 2026, all 18 cases were exercised with no false `COMPLET` observed.

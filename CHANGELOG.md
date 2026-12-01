@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Preserve supplementary attack results when the broker closes before its shutdown response, keep the primary failure, and cover both paths with real broker tests.
+
 - Shorten both READMEs, replace generic headings with task names, and add invoice input/output, conditional-step and refusal examples.
 
 - Prepare the public alpha: English/French entry points, task-oriented documentation, MIT license, macOS CI, portable scenario fixtures and reproducible SVG/PNG infographics.

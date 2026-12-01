@@ -69,7 +69,7 @@ PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 "$DPR_PYTHON" scripts/campaign.py --protocol-only
 ```
 
-La suite contient 45 tests et le prévol rejoue 14 cas sans modèle. La
+La suite contient 47 tests et le prévol rejoue 14 cas sans modèle. La
 [campagne complète de 18 cas](docs/testing.md) ajoute les essais LLM et contrôle
 les deux branches du second playbook. Les clés et preuves du prototype ne
 sont pas publiées. Un clone crée ses propres approbations et preuves.

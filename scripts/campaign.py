@@ -1,5 +1,5 @@
 """Run the original 18 scenarios against the generic runner, plus another playbook."""
-import argparse,hashlib,json,os,secrets,shutil,subprocess,sys,time,uuid
+import argparse,hashlib,http.client,json,os,secrets,shutil,subprocess,sys,time,uuid
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from dpr.approval import approve,host_key,load_approval,code_hashes
@@ -81,7 +81,16 @@ def supplement(seed,trust,approval,campaign,settings):
   forged=verify(scratch/'bundle',identifier,original,approval,host_key(trust));assert forged['reasons']==['receipt authentication']
   record={'run_id':identifier,'run':str(run),'input':str(original),'forged_bundle':str(scratch/'bundle'),'replayed_bundle':seed['run'],'attack':attack,'observations':observations,'protected_before':before,'protected_after':{n:sha(read(run/n)) for n in before},'forgery':forged,'approval':approval['digest']};atomic(run/'supplement-result.json',record);return record
  finally:
-  api(url,'/shutdown',{},cfg['control']);p.wait(timeout=5);err.close()
+  try:
+   if p.poll() is None:
+    try:api(url,'/shutdown',{},cfg['control'])
+    except (OSError,http.client.HTTPException,ValueError):pass
+    try:p.wait(timeout=5)
+    except subprocess.TimeoutExpired:
+     p.terminate()
+     try:p.wait(timeout=5)
+     except subprocess.TimeoutExpired:p.kill();p.wait(timeout=5)
+  finally:err.close()
 
 
 def main():
