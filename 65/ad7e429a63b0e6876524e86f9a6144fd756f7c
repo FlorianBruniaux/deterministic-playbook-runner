@@ -1,0 +1,29 @@
+scripts/campaign.py
+  s_50346d5659eae0::t_e0fe106114a15b 2,84-93
+tests/test_campaign_cleanup.py
+  s_50346d5659eae0::t_e0fe106114a15b 1-59
+docs/testing.md
+  s_50346d5659eae0::t_e0fe106114a15b 12
+README.fr.md
+  s_50346d5659eae0::t_e0fe106114a15b 72
+CHANGELOG.md
+  s_50346d5659eae0::t_e0fe106114a15b 5-6
+README.md
+  s_50346d5659eae0::t_e0fe106114a15b 112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "65ad7e429a63b0e6876524e86f9a6144fd756f7c",
+  "prompts": {},
+  "sessions": {
+    "s_50346d5659eae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba5-d1f9-7a31-b97a-bed678369df0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
