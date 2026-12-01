@@ -2,79 +2,81 @@
 
 [English README](README.md)
 
-**Exécuter un playbook approuvé et vérifier les preuves de chaque étape.**
+DPR exécute un Markdown approuvé, conserve les reçus et vérifie les résultats.
+Les playbooks partagent un moteur Python et un catalogue d'opérations.
 
-DPR transforme un Markdown structuré en contrat exécuté par un moteur Python
-commun. Le broker contrôle l'ordre et les opérations, conserve les reçus de
-début et de résultat, puis le vérificateur recalcule les contrôles. Un agent
-peut demander une étape, mais son texte ne décide pas du verdict.
+**Alpha : fichiers locaux sur macOS, contrat structuré.** La prose libre donne
+un brouillon `UNRESOLVED` à compléter et relire. Le LLM est optionnel, sans
+autorité sur le verdict.
 
-![Du Markdown structuré au contrat approuvé, puis aux opérations contrôlées et aux preuves vérifiées. Le worker confiné ne possède pas la clé d’approbation.](docs/assets/dpr-workflow.fr.png)
+![Un contrat approuvé passe par un broker protégé, puis un vérificateur contrôle les sorties et les reçus.](docs/assets/dpr-workflow.fr.png)
 
-La v0.1 couvre les fichiers locaux sur macOS. Elle ne traduit pas automatiquement
-une prose libre en programme équivalent et ne contient aucune opération AWS.
+## Compiler un playbook
 
-## Démarrer sans LLM
-
-Depuis la racine du dépôt, sur un Mac Apple Silicon avec Python Homebrew :
+Depuis la racine du dépôt, avec Python Homebrew 3.11+ sur Apple Silicon :
 
 ```sh
 DPR_PYTHON=/opt/homebrew/bin/python3
-"$DPR_PYTHON" --version
-PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 "$DPR_PYTHON" -m dpr compile examples/invoices.md
 ```
 
-Python 3.11 ou supérieur est requis. La politique de confinement testée autorise
-Homebrew sous `/opt/homebrew`. Si le sandbox OS manque, le worker est refusé.
-Aucun compte LLM n'est nécessaire pour ces commandes.
+La politique testée demande Seatbelt et Homebrew sous `/opt/homebrew`. Sans
+confinement, le worker est refusé. Suivre [le parcours guidé](docs/getting-started.md)
+pour approuver, exécuter et vérifier sans LLM.
 
-## Essayer un traitement
+## Dédupliquer et totaliser les factures
 
-Le [parcours guidé](docs/getting-started.md) fait exécuter les commandes réelles :
+Dans [le fichier d'exemple](examples/invoices.csv), F002 apparaît deux fois et
+F003 est annulée. Le [playbook](examples/invoices.md) valide les lignes,
+conserve les factures payées uniques et calcule le total :
 
-1. Compiler et relire le contrat des factures.
-2. Approuver l'empreinte précise de cette version.
-3. Lancer le cas nominal : 3 factures, 3575 centimes, `COMPLET`.
-4. Fournir l'entrée contradictoire : arrêt en S02 et `INCOMPLET`.
-5. Altérer une copie des résultats : vérification refusée.
-
-Chaque nouvel essai possède son propre répertoire. Les anciennes preuves ne
-sont pas écrasées. L'approbation et la clé restent dans `.dpr/`, hors du bundle
-du run et ignorées par Git. Une modification du contrat ou du code approuvé
-demande une nouvelle approbation.
-
-## Réutiliser le moteur
-
-Le second [playbook document](examples/document.md) utilise D01-D04. Avec six
-octets, il crée une notice. Avec un octet, la notice est absente et l'étape
-possède un reçu `NOT_APPLICABLE`. Les deux runs terminent `COMPLET`, sans
-modification du moteur ou du catalogue entre les deux contrats.
-
-Une nouvelle procédure compose les [opérations existantes](docs/playbook-format.md).
-Une opération absente demande une implémentation, des contrôles et des tests.
-
-Pour un Markdown libre :
-
-```sh
-"$DPR_PYTHON" -m dpr draft /path/to/existing.md > candidate.md
+```json
+{"count": 3, "total_cents": 3575}
 ```
 
-Le brouillon conserve le texte et crée des actions `UNRESOLVED`. Il ne compile
-pas avant leur résolution et une relecture. Le déterminisme commence au contrat
-approuvé, pas à l'interprétation automatique de la prose.
+Le run termine `COMPLET`, avec une revue requise et douze reçus pour six étapes.
+Avec [deux F002 de montants différents](examples/conflicting.csv), S02 échoue :
+le verdict est `INCOMPLET` et S03 ne crée pas `normalized.csv`.
 
-## Vérifier les garanties testées
+## Créer une notice selon la taille du fichier
 
-La suite contient 45 tests locaux. La [matrice de 18 scénarios](tests/fixtures/scenarios.json)
-couvre aussi omissions, désordre, falsification, rejeu, stockage indisponible
-et crash après un effet. La campagne LLM complète est optionnelle et demande
-un compte compatible. Un refus fournisseur avant outil reste `NON TESTÉ`.
+Le [playbook document](examples/document.md) calcule la taille du fichier.
+Le champ `when` de l'étape D03 conditionne la notice :
 
-Les clés et bundles historiques du prototype ne sont pas publiés. Un clone
-crée ses propres preuves. La vérification HMAC reste privée à l'hôte qui
-possède la clé. Le programme et l'administrateur de cet hôte sont de confiance.
+```json
+{"when": {"file": "digest.json", "field": "bytes", "op": "gte", "value": 4}}
+```
 
-[Installation](docs/installation.md) · [Tests et campagnes](docs/testing.md) ·
-[Architecture](docs/architecture.md) · [Limites de sécurité](docs/SECURITY.md) ·
-[Licence MIT](LICENSE)
+Avec `document.txt` (six octets), `notice.json` existe. Avec `tiny.txt` (un octet),
+la notice est absente et l'étape possède un reçu `NOT_APPLICABLE`. Les deux
+runs terminent `COMPLET`, sans modifier le moteur ou le catalogue.
+
+## Refuser les étapes sautées et les résultats altérés
+
+Demander S04 pendant S02 fait refuser l'opération avant son effet. Altérer
+`totals.json` après un run fait échouer sa vérification. Des reçus d'un ancien
+run sont rejetés pour une nouvelle identité.
+
+L'approbation lie le contrat au code. Le broker écrit un reçu avant l'effet,
+puis son résultat contrôlé. La reprise vérifie l'effet sans le rejouer ou
+s'arrête si son état reste incertain. L'hôte et l'administrateur sont de
+confiance. La vérification HMAC demande la clé privée de l'hôte.
+
+## Lancer les tests
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
+"$DPR_PYTHON" scripts/campaign.py --protocol-only
+```
+
+La suite contient 45 tests et le prévol rejoue 14 cas sans modèle. La
+[campagne complète de 18 cas](docs/testing.md) ajoute les essais LLM et contrôle
+les deux branches du second playbook. Les clés et preuves du prototype ne
+sont pas publiées. Un clone crée ses propres approbations et preuves.
+
+Une nouvelle procédure compose les [opérations existantes](docs/playbook-format.md).
+Une opération absente demande du code, des contrôles et des tests. AWS reste
+hors du périmètre v0.1.
+
+[Installation](docs/installation.md) · [Architecture](docs/architecture.md) ·
+[Limites de sécurité](docs/SECURITY.md) · [Licence MIT](LICENSE)

@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Shorten both READMEs, replace generic headings with task names, and add invoice input/output, conditional-step and refusal examples.
+
 - Prepare the public alpha: English/French entry points, task-oriented documentation, MIT license, macOS CI, portable scenario fixtures and reproducible SVG/PNG infographics.
 
 - Rewrite the README in French with the project pitch, an architecture diagram, a guided offline demo, expected failures, test commands and current scope.
