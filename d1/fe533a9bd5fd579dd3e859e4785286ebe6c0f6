@@ -1,0 +1,47 @@
+tests/test_authoring_examples.py
+  s_50346d5659eae0::t_3b400522943dd1 1-38
+.agents/skills/dpr/SKILL.md
+  s_50346d5659eae0::t_2c2ffb94a1cda9 1-53
+.agents/skills/dpr/evals/scenarios.json
+  s_50346d5659eae0::t_fd09be7c3be744 1-33
+.claude/skills/dpr
+  s_50346d5659eae0::t_766f7b7a01e5ee 1
+.gitignore
+  s_50346d5659eae0::t_2925775539d76e 16-18
+AGENTS.md
+  s_50346d5659eae0::t_c78f44e6a2dda1 1-33
+CHANGELOG.md
+  s_50346d5659eae0::t_79e0d0202fb08c 5-6
+CLAUDE.md
+  s_50346d5659eae0::t_6f7f2996dcf4db 1-3
+README.fr.md
+  s_50346d5659eae0::t_a92c3d55a55cab 27-32,78
+README.md
+  s_50346d5659eae0::t_6508f9e2003b4e 43-53,123
+docs/testing.md
+  s_50346d5659eae0::t_407a94e9c69b1e 12,16-18
+docs/write-a-playbook.fr.md
+  s_50346d5659eae0::t_c96dcaa25666e9 1-133
+examples/document-source.fr.md
+  s_50346d5659eae0::t_5b4ee209f76ebc 1-12
+examples/document.fr.md
+  s_50346d5659eae0::t_d8ebd6ed10105f 1-39
+prompts/structure-playbook.fr.md
+  s_50346d5659eae0::t_1fa3544ff3bad0 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d1fe533a9bd5fd579dd3e859e4785286ebe6c0f6",
+  "prompts": {},
+  "sessions": {
+    "s_50346d5659eae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba5-d1f9-7a31-b97a-bed678369df0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
