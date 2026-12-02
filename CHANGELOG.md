@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Add English/French fit guidance distinguishing protected execution from declarations, artifact hashes and conditional skips. Add a synthetic records playbook with valid/conflicting CSV fixtures and two confined-worker tests, without extending the operation catalogue.
+
 - Replace the README infographics with English/French Gemini illustrations in ivory, graphite and orange. Show contract preparation, approval, per-step receipts, verification and the document example. Keep the editable technical diagrams and save the generation prompts.
 
 - Add a French authoring walkthrough, copyable Claude prompt, annotated source/contract example and a shared DPR skill with repository instructions for Claude Code and Codex. Keep drafts private and stop before operator approval. Exercise byte-count boundaries and both conditional branches of the new example.

@@ -2,6 +2,8 @@
 
 > Execute approved structured Markdown through a fixed Python runner with protected effects and authenticated evidence.
 
+- [Fit and alternatives](docs/when-to-use.md): choose DPR only when its worker boundary adds value.
+- [Records example](docs/records-example.md): distinct entity keys, literal expected results and refusal.
 - [README](README.md): product scope and first commands.
 - [Installation](docs/installation.md): macOS/Homebrew requirements.
 - [Quickstart](docs/getting-started.md): compile, approve, execute, reject invalid input, detect tampering.

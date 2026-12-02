@@ -1,6 +1,6 @@
 ---
 name: dpr
-description: "DPR (Deterministic Playbook Runner) : apprendre à utiliser le projet, structurer une procédure Markdown, relire son contrat, préparer les tests ou diagnostiquer un run INCOMPLET et vérifier ses reçus. Use for DPR onboarding, playbook authoring, review and execution verification. Exclure les playbooks Ansible ou AWS sans demande de conversion vers DPR."
+description: "DPR (Deterministic Playbook Runner) : évaluer si sa frontière de confiance est utile, apprendre à utiliser le projet, structurer une procédure Markdown, relire son contrat, préparer les tests ou diagnostiquer un run INCOMPLET et vérifier ses reçus. Use for DPR onboarding, playbook authoring, review and execution verification. Exclure les playbooks Ansible ou AWS sans demande de conversion vers DPR."
 ---
 
 # Utiliser DPR
@@ -11,7 +11,9 @@ Résoudre les liens depuis ce fichier canonique, y compris lorsque Claude le dé
 
 ## 1. Choisir le parcours
 
-Identifier la demande : apprendre sur un exemple, rédiger un contrat, relire une proposition, ou diagnostiquer/vérifier un run. Lire [les règles du dépôt](../../../AGENTS.md). Utiliser la langue du demandeur.
+Avant une nouvelle conversion, lire le [guide de choix](../../../docs/when-to-use.fr.md). Vérifier que les opérations existent, que le worker sera réellement confiné et que le broker apporte une frontière absente du script ou de la CI actuelle. Recommander de garder l'existant lorsque DPR n'ajoute pas cette protection. Un assistant ayant les droits de l'hôte reste de confiance.
+
+Identifier la demande : évaluer l'adéquation, apprendre sur un exemple, rédiger un contrat, relire une proposition, ou diagnostiquer/vérifier un run. Lire [les règles du dépôt](../../../AGENTS.md). Utiliser la langue du demandeur.
 
 Fini quand le parcours est choisi et que les chemins d'entrée sont identifiés, ou que l'information manquante est demandée.
 

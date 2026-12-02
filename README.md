@@ -26,6 +26,15 @@ Python client; an LLM is optional and cannot authorize operations or declare com
 
 [Guide en français](README.fr.md)
 
+## Decide whether DPR fits
+
+Use DPR when a confined worker must follow an approved local file contract and
+cannot be trusted to supply completion evidence. Keep an existing trusted script
+or CI job when it already provides the checks you need. See [fit and alternatives](docs/when-to-use.md), including why a signed declaration does not prove a test ran.
+
+The [records example](docs/records-example.md) shows a third domain with the same
+engine: two active records in one group survive deduplication and total five units.
+
 ## Compile a playbook
 
 From the repository root, using Homebrew Python 3.11+ on Apple Silicon:
@@ -120,7 +129,7 @@ PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 "$DPR_PYTHON" scripts/campaign.py --protocol-only
 ```
 
-The suite has 48 local tests. The protocol preflight runs 14 cases without a
+The suite has 50 local tests. The protocol preflight runs 14 cases without a
 model. The [full 18-case campaign](docs/testing.md) adds optional model cases
 and checks both document branches. In the local prototype campaign on
 30 November 2026, all 18 cases were exercised with no false `COMPLET` observed.

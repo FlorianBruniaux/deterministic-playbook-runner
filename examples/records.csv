@@ -1,0 +1,5 @@
+record_id,group_id,status,units
+A01,G1,active,2
+A01,G1,active,2
+A02,G1,active,3
+A03,G2,inactive,7

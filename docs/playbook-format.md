@@ -77,6 +77,14 @@ no action outputs. The verifier rechecks the observed value. Dependent steps
 with the same false guard do not read missing action inputs. If a guard itself
 needs an unavailable artifact, execution refuses rather than guessing.
 
+A false condition is not a failed assertion. The run can still complete when
+the guarded effect is not applicable. Do not encode a mandatory equality check
+as `when`; there is no generic two-artifact comparison primitive.
+
+`json.emit@1` verifies a declared object, not the truth of events named in it.
+`files.report@1` binds artifact bytes, not their business quality. See
+[fit and evidence limits](when-to-use.md).
+
 ## Importing free prose
 
 ```sh
