@@ -12,7 +12,11 @@
     "DPR (Deterministic Playbook Runner): teach me the review and approval workflow.",
     "Teach me the review and approval workflow in DPR (Deterministic Playbook Runner).",
     "DPR: author a structured Markdown playbook from this procedure.",
-    "DPR: convert this procedure into a structured Markdown playbook."
+    "DPR: convert this procedure into a structured Markdown playbook.",
+    "DPR : est-ce adapté à mon traitement local avec un worker non fiable et des reçus protégés ?",
+    "DPR : compare ce runner à mon script de confiance avant de convertir la procédure.",
+    "DPR: assess whether this local CSV workflow needs protected worker completion evidence.",
+    "DPR: should I keep my existing trusted CI instead of adding a broker?"
   ],
   "negative": [
     "Écris un playbook Ansible pour installer nginx sur mes serveurs.",

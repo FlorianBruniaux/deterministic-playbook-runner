@@ -29,6 +29,8 @@ jobs:
           fi
           "$DPR_PYTHON" --version
           echo "DPR_PYTHON=$DPR_PYTHON" >> "$GITHUB_ENV"
+      - name: Check documentation targets and public paths
+        run: '"$DPR_PYTHON" scripts/check_docs.py'
       - name: Local suite with actual Seatbelt workers
         run: '"$DPR_PYTHON" -m unittest discover -s tests -v'
       - name: Protocol acceptance preflight

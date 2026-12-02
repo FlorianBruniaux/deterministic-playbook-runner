@@ -13,6 +13,12 @@ flowchart TD
     G --> H[Vérification des résultats et des reçus]
 ```
 
+Avant de rédiger, lire le [guide de choix](when-to-use.fr.md). Un script ou une CI
+existante peut suffire. Vérifier ce que chaque opération prouve et laisser les
+obligations absentes `UNRESOLVED`. Si DPR n'ajoute aucune protection utile,
+le parcours s'arrête au verdict justifié, sans brouillon ni compilation, sauf
+demande explicite d'un essai pédagogique.
+
 ## 1. Partir d'une procédure concrète
 
 Le [texte source fourni](../examples/document-source.fr.md) demande de copier un document, mesurer ses octets, créer une notice à partir de quatre octets et écrire un rapport. L'entrée [document.txt](../examples/document.txt) fait six octets. [tiny.txt](../examples/tiny.txt) en fait un.

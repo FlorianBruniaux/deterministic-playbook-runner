@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Reject non-object receipt JSON with a structured `INCOMPLET` verdict and CLI exit 2. Add API/CLI regressions, executable records walkthrough checks, confined-worker step refusals and replay tests, empty-selection and invalid-record cases. Make the records tutorial self-contained, clarify when authoring stops without conversion, and check documentation targets/public paths in CI. Runtime changes require fresh approvals. Re-run all 18 acceptance cases and offline verification, preserving an initial provider-capacity failure and its same-model retry.
+
+- Add English/French fit guidance distinguishing protected execution from declarations, artifact hashes and conditional skips. Add a synthetic records playbook with valid/conflicting CSV fixtures and two confined-worker tests, without extending the operation catalogue.
+
 - Replace the README infographics with English/French Gemini illustrations in ivory, graphite and orange. Show contract preparation, approval, per-step receipts, verification and the document example. Keep the editable technical diagrams and save the generation prompts.
 
 - Add a French authoring walkthrough, copyable Claude prompt, annotated source/contract example and a shared DPR skill with repository instructions for Claude Code and Codex. Keep drafts private and stop before operator approval. Exercise byte-count boundaries and both conditional branches of the new example.

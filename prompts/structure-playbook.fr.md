@@ -5,6 +5,8 @@ Depuis un clone de DPR, ouvrir Claude Code à la racine du dépôt. Remplacer le
 ```text
 Utilise le skill DPR du dépôt pour transformer ma procédure en brouillon de contrat exécutable. Commence par lire .agents/skills/dpr/SKILL.md, puis les références nécessaires.
 
+Avant une conversion, lis docs/when-to-use.fr.md. Identifie la frontière manquante : quelles déclarations ou étapes un worker non fiable pourrait-il falsifier ? Si le script ou la CI de confiance existante couvre déjà le besoin, recommande de le garder et explique pourquoi. Une simple compatibilité CSV ne suffit pas à justifier DPR. Pour un essai pédagogique explicitement demandé, indique que les données sont synthétiques. Si tu recommandes de garder l'existant et que je n'ai pas demandé d'essai pédagogique, termine après le verdict justifié : ne crée aucun fichier et ne lance pas la compilation. Les livrables suivants concernent uniquement une conversion retenue ou cet essai explicite.
+
 Livrables dans un nouveau sous-dossier de drafts/ :
 - playbook.md : contrat Markdown DPR, jamais déclaré approuvé.
 - review.md : correspondance de chaque obligation source, points non résolus et exemples d'entrée/sortie à vérifier.
@@ -16,6 +18,8 @@ Avant de rédiger, décompose chaque obligation. Préserve l'ordre, les unités,
 Utilise exclusivement les actions et arguments existants de docs/playbook-format.md et dpr/catalog.py. Ne crée ni opération, ni import Python, ni commande shell dans le contrat. Ne modifie pas le moteur, ses contrôles ou son confinement.
 
 Le Markdown doit contenir exactement une déclaration dpr-playbook avec schema, id et steps. Chaque titre de niveau 2 porte un ID d'étape et contient exactement un bloc dpr-step avec id, action, args et éventuellement when. Aucun autre champ. Les IDs et leur ordre doivent correspondre à la déclaration. Les noms d'artefacts sont des noms de fichiers plats. Une entrée d'étape doit provenir d'une sortie précédente.
+
+Un when faux autorise NOT_APPLICABLE et peut laisser le run COMPLET. Ne le transforme pas en assertion bloquante. Les empreintes de files.report lient des octets, sans prouver un événement extérieur.
 
 Pour chaque obligation, review.md doit indiquer : passage source, ID, action/arguments/condition, résultat attendu, contrôle existant et statut COUVERT ou UNRESOLVED. Distingue la correspondance proposée par toi de la validation humaine encore nécessaire.
 

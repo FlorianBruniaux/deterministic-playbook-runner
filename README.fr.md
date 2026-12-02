@@ -11,6 +11,18 @@ autorité sur le verdict.
 
 ![Un contrat approuvé passe par un broker protégé, puis un vérificateur contrôle les sorties et les reçus.](docs/assets/dpr-overview.fr.png)
 
+## Choisir DPR ou garder son script
+
+DPR peut servir lorsqu'un worker confiné doit suivre un contrat local approuvé
+sans fournir lui-même ses preuves. Garder un script de confiance ou une CI qui
+réalise déjà les contrôles nécessaires. Le [guide de choix](docs/when-to-use.fr.md)
+explique aussi pourquoi une déclaration signée ne prouve pas qu'un test a tourné.
+
+Le [troisième exemple](docs/records-example.md) conserve deux fiches actives du
+même groupe et totalise cinq unités, sans modifier le moteur. Le parcours
+fournit les commandes complètes. Sans fiche active, ce contrat termine aussi
+`COMPLET`, avec un total nul : il n'impose pas de minimum métier.
+
 ## Compiler un playbook
 
 Depuis la racine du dépôt, avec Python Homebrew 3.11+ sur Apple Silicon :
@@ -75,7 +87,7 @@ PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 "$DPR_PYTHON" scripts/campaign.py --protocol-only
 ```
 
-La suite contient 48 tests et le prévol rejoue 14 cas sans modèle. La
+La suite contient 59 tests et le prévol rejoue 14 cas sans modèle. La
 [campagne complète de 18 cas](docs/testing.md) ajoute les essais LLM et contrôle
 les deux branches du second playbook. Les clés et preuves du prototype ne
 sont pas publiées. Un clone crée ses propres approbations et preuves.
