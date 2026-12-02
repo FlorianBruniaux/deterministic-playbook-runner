@@ -15,7 +15,9 @@ flowchart TD
 
 Avant de rédiger, lire le [guide de choix](when-to-use.fr.md). Un script ou une CI
 existante peut suffire. Vérifier ce que chaque opération prouve et laisser les
-obligations absentes `UNRESOLVED`.
+obligations absentes `UNRESOLVED`. Si DPR n'ajoute aucune protection utile,
+le parcours s'arrête au verdict justifié, sans brouillon ni compilation, sauf
+demande explicite d'un essai pédagogique.
 
 ## 1. Partir d'une procédure concrète
 

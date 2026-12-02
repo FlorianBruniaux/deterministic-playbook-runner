@@ -19,7 +19,9 @@ réalise déjà les contrôles nécessaires. Le [guide de choix](docs/when-to-us
 explique aussi pourquoi une déclaration signée ne prouve pas qu'un test a tourné.
 
 Le [troisième exemple](docs/records-example.md) conserve deux fiches actives du
-même groupe et totalise cinq unités, sans modifier le moteur.
+même groupe et totalise cinq unités, sans modifier le moteur. Le parcours
+fournit les commandes complètes. Sans fiche active, ce contrat termine aussi
+`COMPLET`, avec un total nul : il n'impose pas de minimum métier.
 
 ## Compiler un playbook
 
@@ -85,7 +87,7 @@ PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 "$DPR_PYTHON" scripts/campaign.py --protocol-only
 ```
 
-La suite contient 50 tests et le prévol rejoue 14 cas sans modèle. La
+La suite contient 59 tests et le prévol rejoue 14 cas sans modèle. La
 [campagne complète de 18 cas](docs/testing.md) ajoute les essais LLM et contrôle
 les deux branches du second playbook. Les clés et preuves du prototype ne
 sont pas publiées. Un clone crée ses propres approbations et preuves.

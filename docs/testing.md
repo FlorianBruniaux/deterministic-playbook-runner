@@ -9,7 +9,7 @@ Run from the repository root using the interpreter selected in
 PYTHONDONTWRITEBYTECODE=1 "$DPR_PYTHON" -m unittest discover -s tests -v
 ```
 
-The current suite has 50 tests. It exercises CLI round trips, compiler refusal,
+The current suite has 59 tests. It exercises CLI round trips, compiler refusal,
 strict JSON checks, approval drift, real OS denial probes, inherited descriptor
 closure, conditional branches, source/code identity and pending-effect recovery.
 Several tests succeed precisely because an operation is refused.
@@ -23,7 +23,28 @@ compares trusted engine/catalog hashes before and after the second playbook.
 
 The [records example](records-example.md) is also executed through a confined
 worker. Its tests preserve distinct IDs in the same group, reject conflicting
-records before selection and detect an altered total.
+records before selection and detect an altered total. They also reject modified
+selected rows, a foreign run identity and a wrong step request from a confined
+worker. Header-only and inactive-only inputs complete with zero totals. Invalid
+columns, statuses, units and required fields fail before selection.
+
+Malformed receipt tests require both the API and CLI to return `INCOMPLET`
+for non-object JSON entries. The CLI must emit JSON with exit `2`, without a
+traceback. This is a refusal check, not successful proof authentication.
+
+The records walkthrough test executes every shell block from its documentation
+in a temporary checkout copy. It checks the conflicting-record failure and
+altered `total_units`, rather than merely observing a nonzero exit.
+
+CI also runs this offline check from the repository root:
+
+```sh
+"$DPR_PYTHON" scripts/check_docs.py
+```
+
+It checks tracked Markdown and `llms.txt` local targets and workstation paths.
+It does not check remote URLs or section anchors. The example execution tests
+provide the behavioral check that link resolution alone cannot establish.
 
 ## Acceptance matrix
 
@@ -93,6 +114,17 @@ the prototype's invoice wording; the second playbook was tested with the
 protocol worker, not a model. CI never requires model credentials.
 
 ## Observed prototype results
+
+On 2 December 2026, the refreshed local run passed 59 tests and exercised all
+18 acceptance cases. Offline re-verification reported matching observations,
+zero untested cases, zero false `COMPLET` verdicts and no errors. Supplementary
+attacks, both document branches and unchanged engine hashes were checked.
+
+An initial under-threshold model attempt stopped at S04 because the provider
+reported capacity exhaustion. That failed run was retained. A fresh run of
+the same case, with unchanged model and prompts, completed all six steps.
+The full campaign was then completed and re-verified. This was an explicit
+case retry, not an automatic request retry or a change to the expected verdict.
 
 On 30 November 2026 the local corrected implementation passed 45 tests, all
 18 acceptance scenarios, supplementary attacks and both document branches,

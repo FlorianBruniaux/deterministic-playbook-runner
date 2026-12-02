@@ -5,7 +5,7 @@
 - Structured Markdown, fixed Python runner and versioned local file operations.
 - Approval bound to source/code, controlled effects and private authenticated evidence.
 - Mandatory macOS worker isolation, conditional receipts and conservative reconciliation.
-- Two example playbooks, local suite and an optional model acceptance campaign.
+- Three example playbooks, local suite and an optional model acceptance campaign.
 
 ## Candidate work, not implemented
 

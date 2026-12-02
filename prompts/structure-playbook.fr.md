@@ -5,7 +5,7 @@ Depuis un clone de DPR, ouvrir Claude Code à la racine du dépôt. Remplacer le
 ```text
 Utilise le skill DPR du dépôt pour transformer ma procédure en brouillon de contrat exécutable. Commence par lire .agents/skills/dpr/SKILL.md, puis les références nécessaires.
 
-Avant une conversion, lis docs/when-to-use.fr.md. Identifie la frontière manquante : quelles déclarations ou étapes un worker non fiable pourrait-il falsifier ? Si le script ou la CI de confiance existante couvre déjà le besoin, recommande de le garder et explique pourquoi. Une simple compatibilité CSV ne suffit pas à justifier DPR. Pour un essai pédagogique explicitement demandé, indique que les données sont synthétiques.
+Avant une conversion, lis docs/when-to-use.fr.md. Identifie la frontière manquante : quelles déclarations ou étapes un worker non fiable pourrait-il falsifier ? Si le script ou la CI de confiance existante couvre déjà le besoin, recommande de le garder et explique pourquoi. Une simple compatibilité CSV ne suffit pas à justifier DPR. Pour un essai pédagogique explicitement demandé, indique que les données sont synthétiques. Si tu recommandes de garder l'existant et que je n'ai pas demandé d'essai pédagogique, termine après le verdict justifié : ne crée aucun fichier et ne lance pas la compilation. Les livrables suivants concernent uniquement une conversion retenue ou cet essai explicite.
 
 Livrables dans un nouveau sous-dossier de drafts/ :
 - playbook.md : contrat Markdown DPR, jamais déclaré approuvé.

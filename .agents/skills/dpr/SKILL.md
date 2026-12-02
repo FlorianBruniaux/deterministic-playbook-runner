@@ -13,9 +13,11 @@ Résoudre les liens depuis ce fichier canonique, y compris lorsque Claude le dé
 
 Avant une nouvelle conversion, lire le [guide de choix](../../../docs/when-to-use.fr.md). Vérifier que les opérations existent, que le worker sera réellement confiné et que le broker apporte une frontière absente du script ou de la CI actuelle. Recommander de garder l'existant lorsque DPR n'ajoute pas cette protection. Un assistant ayant les droits de l'hôte reste de confiance.
 
+Si l'évaluation conclut que l'existant suffit, terminer par ce verdict et sa justification. Ne créer ni brouillon ni dossier drafts/, et ne pas compiler. Continuer vers un exemple synthétique seulement si le demandeur le souhaite explicitement. Les étapes 3 et 4 concernent la rédaction ou la revue d'un contrat, pas une simple évaluation ou un diagnostic.
+
 Identifier la demande : évaluer l'adéquation, apprendre sur un exemple, rédiger un contrat, relire une proposition, ou diagnostiquer/vérifier un run. Lire [les règles du dépôt](../../../AGENTS.md). Utiliser la langue du demandeur.
 
-Fini quand le parcours est choisi et que les chemins d'entrée sont identifiés, ou que l'information manquante est demandée.
+Fini quand le parcours est choisi et que les chemins d'entrée sont identifiés, ou que l'information manquante est demandée. Pour une évaluation sans conversion, le verdict justifié termine le parcours.
 
 ## 2. Charger les seules références utiles
 

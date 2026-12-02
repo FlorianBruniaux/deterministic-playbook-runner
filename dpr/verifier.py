@@ -36,6 +36,8 @@ def audit(run, run_id, original, approval, key):
     completed, pending, failed, previous = [], None, False, None
     # Authenticate every record before examining business results.
     for i, event in enumerate(events):
+        if not isinstance(event, dict):
+            raise ValueError('invalid receipt structure')
         body = {k: v for k, v in event.items() if k != 'auth'}
         if not hmac.compare_digest(event.get('auth', ''), mac(key, 'dpr.receipt.v1', body)):
             raise ValueError('receipt authentication')
