@@ -1,0 +1,53 @@
+CHANGELOG.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 5-6
+examples/records-conflicting.csv
+  s_50346d5659eae0::t_51eb4f5dd2205a 1-4
+docs/playbook-format.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 80-87
+examples/records.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 1-107
+README.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 29-37,132
+docs/when-to-use.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 1-57
+.agents/skills/dpr/SKILL.md
+  s_50346d5659eae0::t_f7a7dd6614209d 3,14-16
+.agents/skills/dpr/evals/scenarios.json
+  s_50346d5659eae0::t_f7a7dd6614209d 15-19
+docs/when-to-use.fr.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 1-59
+tests/test_records_example.py
+  s_50346d5659eae0::t_51eb4f5dd2205a 1-52
+prompts/structure-playbook.fr.md
+  s_50346d5659eae0::t_d4821c8c4beb22 8-9,22
+  s_50346d5659eae0::t_da3e3dbbd10f37 23
+docs/testing.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 12,24-26
+  s_50346d5659eae0::t_cd862af3f46a20 27
+docs/records-example.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 1-55
+llms.txt
+  s_50346d5659eae0::t_51eb4f5dd2205a 5-6
+docs/write-a-playbook.fr.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 16-19
+examples/records.csv
+  s_50346d5659eae0::t_51eb4f5dd2205a 1-5
+README.fr.md
+  s_50346d5659eae0::t_51eb4f5dd2205a 14-23,88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d0908cac81c841a6124b906b7462027aa59a368f",
+  "prompts": {},
+  "sessions": {
+    "s_50346d5659eae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba5-d1f9-7a31-b97a-bed678369df0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
