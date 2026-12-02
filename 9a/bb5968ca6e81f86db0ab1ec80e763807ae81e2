@@ -1,0 +1,58 @@
+tests/test_verifier_receipts.py
+  s_50346d5659eae0::t_18454fc089ffa5 1-59
+tests/test_records_walkthrough.py
+  s_50346d5659eae0::t_18454fc089ffa5 1-45
+.github/workflows/tests.yml
+  s_50346d5659eae0::t_373a3ee8cc7932 32-33
+scripts/check_docs.py
+  s_50346d5659eae0::t_72bfcaf2a81fef 22
+  s_50346d5659eae0::t_373a3ee8cc7932 1-21,23-35,37-41
+  s_50346d5659eae0::t_5b2164e4af92f6 36
+CHANGELOG.md
+  s_50346d5659eae0::t_72bfcaf2a81fef 5
+  s_50346d5659eae0::t_373a3ee8cc7932 6
+tests/test_records_example.py
+  s_50346d5659eae0::t_e2126882dd0ac9 3-6,14-15,59-154
+docs/testing.md
+  s_50346d5659eae0::t_373a3ee8cc7932 12,26-47
+  s_50346d5659eae0::t_9823ce47ef8275 118-128
+ROADMAP.md
+  s_50346d5659eae0::t_373a3ee8cc7932 8
+README.md
+  s_50346d5659eae0::t_373a3ee8cc7932 132
+  s_50346d5659eae0::t_d7b8cd5ceee7ff 134-136
+tests/test_docs_check.py
+  s_50346d5659eae0::t_f36391a5dfa112 19
+  s_50346d5659eae0::t_72bfcaf2a81fef 28-31
+  s_50346d5659eae0::t_e2126882dd0ac9 1-18,20-27
+README.fr.md
+  s_50346d5659eae0::t_373a3ee8cc7932 22-24,90
+.agents/skills/dpr/SKILL.md
+  s_50346d5659eae0::t_5b5dfd39ce5dab 16-17,20
+docs/SECURITY.md
+  s_50346d5659eae0::t_07686e5a9831b9 7
+docs/records-example.md
+  s_50346d5659eae0::t_61de9bd82244ee 15-17,19,22-26,29-55,71-117
+docs/write-a-playbook.fr.md
+  s_50346d5659eae0::t_72a903f395ae34 18-20
+dpr/verifier.py
+  s_50346d5659eae0::t_bf6081871ebb9e 39-40
+prompts/structure-playbook.fr.md
+  s_50346d5659eae0::t_2252242797a77d 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9abb5968ca6e81f86db0ab1ec80e763807ae81e2",
+  "prompts": {},
+  "sessions": {
+    "s_50346d5659eae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba5-d1f9-7a31-b97a-bed678369df0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
